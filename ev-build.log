@@ -1,0 +1,140 @@
+sealed data: 1030 products
+products since 2020-01-01: 120
+cards to price: 33916
+  priced 75/33916 (4 s)
+  priced 3075/33916 (84 s)
+  priced 6075/33916 (166 s)
+  priced 9075/33916 (307 s)
+  priced 12075/33916 (388 s)
+  priced 15075/33916 (410 s)
+  priced 18075/33916 (581 s)
+  priced 21075/33916 (603 s)
+  priced 24075/33916 (743 s)
+  priced 27075/33916 (825 s)
+  priced 30075/33916 (906 s)
+  priced 33075/33916 (987 s)
+priced: 33916/33916; not on Scryfall: 0
+box sizes from MTGJSON: 118 (trk-collector 12, trk-play 30, fra-collector 12, fra-play 30, hob-collector 12, hob-play 30, msh-collector 12, msh-play 30, sos-collector 12, sos-play 30, tmt-collector 12, tmt-play 30, ecl-collector 12, ecl-play 30, tla-collector 12, tla-play 30, spm-collector 12, spm-play 30, eoe-collector 12, eoe-play 30, fin-collector 12, fin-play 30, tdm-collector 12, tdm-play 30, dft-collector 12, dft-play 30, inr-collector 12, inr-play 36, fdn-collector 12, fdn-play 36)
+trk-collector    gross €  317  net €  268  unpriced 0%  top: Sheoldred, the Apocalypse 3%; Mr. Spock, Science Officer (foil) 1%; Deep Space 9 1%
+trk-play         gross €  155  net €  103  unpriced 0%  top: Deep Space 9 5%; Anthropological Mission 3%; Borg Cube 2%
+mbc-draft        gross € 1373  net € 1194  unpriced 2%  top: Homer, the Hermit 3%; Ekthi, Contaminator Priest 3%; Maular, the Next Evolution 2%
+fra-collector    gross €  212  net €  166  unpriced 0%  top: The Theorist, Jace Beleren 3%; The Theorist, Jace Beleren (foil) 3%; Avacyn, Angel of Horror 2%
+fra-play         gross €  118  net €   67  unpriced 0%  top: The Theorist, Jace Beleren 7%; Hexhaven Invigorator 3%; Emrakul, the Exigent Doom 2%
+hob-collector    gross €  482  net €  424  unpriced 0%  top: Mox Amber (foil) 3%; The One Ring (foil) 3%; Mox Amber 3%
+hob-play         gross €  107  net €   62  unpriced 0%  top: Gleaming Splendor 7%; Smaug the Magnificent 5%; The Queen of Dale 5%
+msh-collector    gross €  307  net €  258  unpriced 0%  top: The Mind Stone (foil) 7%; Doctor Doom (foil) 4%; Thanos, the Mad Titan (foil) 4%
+msh-play         gross €  112  net €   67  unpriced 0%  top: The Mind Stone 11%; Mjölnir, Hammer of Thor 3%; The Ten Rings 3%
+sos-collector    gross €  319  net €  269  unpriced 0%  top: Force of Will (foil) 5%; Vampiric Tutor (foil) 3%; Force of Will 3%
+sos-play         gross €  126  net €   74  unpriced 0%  top: Erode 4%; Force of Will 3%; Vampiric Tutor 2%
+tmt-collector    gross €  240  net €  195  unpriced 0%  top: Doubling Season 4%; Trouble in Pairs 4%; Shadowspear 3%
+tmt-play         gross €   95  net €   49  unpriced 0%  top: Krang, Utrom Warlord 5%; Cool but Rude 4%; Super Shredder 4%
+ecl-collector    gross €  230  net €  179  unpriced 0%  top: Hexing Squelcher 4%; Hexing Squelcher (foil) 3%; Moonshadow (foil) 2%
+ecl-play         gross €  145  net €   87  unpriced 0%  top: Hexing Squelcher 7%; Moonshadow 4%; Formidable Speaker 3%
+tla-collector    gross €  409  net €  349  unpriced 0%  top: Avatar Aang // Aang, Master of Elements (foil) 5%; Toph, the First Metalbender (foil) 4%; Badgermole Cub (foil) 2%
+tla-play         gross €  156  net €  101  unpriced 0%  top: Badgermole Cub 7%; Wan Shi Tong, Librarian 6%; Redirect Lightning 4%
+spm-collector    gross €  257  net €  211  unpriced 0%  top: The Soul Stone (foil) 8%; The Soul Stone (foil) 4%; Eddie Brock // Venom, Lethal Protector (foil) 4%
+spm-play         gross €  110  net €   66  unpriced 0%  top: The Soul Stone 22%; Multiversal Passage 5%; Norman Osborn // Green Goblin 3%
+eoe-collector    gross €  446  net €  392  unpriced 0%  top: Sothera, the Supervoid (foil) 6%; Ancient Tomb 2%; Tezzeret, Cruel Captain (foil) 2%
+eoe-play         gross €  212  net €  154  unpriced 0%  top: Icetill Explorer 6%; Quantum Riddler 5%; Ouroboroid 4%
+fin-collector    gross € 1050  net €  963  unpriced 0%  top: Traveling Chocobo (foil) 10%; Traveling Chocobo (foil) 5%; Y'shtola, Night's Blessed (foil) 4%
+fin-play         gross €  216  net €  156  unpriced 0%  top: Buster Sword 3%; Vivi Ornitier 3%; Summon: Bahamut 3%
+tdm-collector    gross €  370  net €  315  unpriced 0%  top: Scalding Tarn (foil) 4%; Misty Rainforest (foil) 4%; Ugin, Eye of the Storms (foil) 3%
+tdm-play         gross €  148  net €   97  unpriced 0%  top: Ugin, Eye of the Storms 7%; Voice of Victory 7%; Elspeth, Storm Slayer 7%
+dft-collector    gross €  167  net €  124  unpriced 0%  top: Chrome Mox (foil) 6%; Riverpyre Verge 4%; Monument to Endurance 4%
+dft-play         gross €  122  net €   70  unpriced 0%  top: Monument to Endurance 8%; Riverpyre Verge 6%; Chrome Mox 5%
+inr-collector    gross €  323  net €  269  unpriced 0%  top: Griselbrand 2%; Craterhoof Behemoth 2%; Dauntless Cathar (foil) 2%
+inr-play         gross €  229  net €  147  unpriced 0%  top: Edgar Markov 3%; Griselbrand 3%; The Meathook Massacre 3%
+fdn-collector    gross €  433  net €  380  unpriced 0%  top: Doubling Season (foil) 4%; Llanowar Elves (foil) 4%; Bloodthirsty Conqueror (foil) 3%
+fdn-play         gross €  192  net €  123  unpriced 0%  top: Bloodthirsty Conqueror 5%; Doubling Season 4%; Twinflame Tyrant 3%
+dsk-collector    gross €  296  net €  247  unpriced 0%  top: Valgavoth, Terror Eater (foil) 3%; Overlord of the Balemurk (foil) 2%; Enduring Vitality (foil) 2%
+dsk-play         gross €  191  net €  125  unpriced 0%  top: Untimely Malfunction 4%; Enduring Tenacity 3%; Overlord of the Balemurk 3%
+blb-collector    gross €  532  net €  471  unpriced 0%  top: Ms. Bumbleflower (foil) 5%; Baylen, the Haymaker (foil) 2%; Lumra, Bellow of the Woods (foil) 2%
+blb-play         gross €  232  net €  154  unpriced 0%  top: Three Tree City 4%; Caretaker's Talent 3%; Lumra, Bellow of the Woods 3%
+mb2-draft        gross €  370  net €  287  unpriced 0%  top: Urza's Saga 2%; Displacer Kitten 2%; Lotus Petal 1%
+acr-collector    gross €  239  net €  205  unpriced 20%  top: Black Market Connections 6%; Ezio Auditore da Firenze (foil) 5%; Leonardo da Vinci (foil) 5%
+mh3-collector    gross €  562  net €  500  unpriced 2%  top: Esper Sentinel 2%; Esper Sentinel (foil) 2%; Ragavan, Nimble Pilferer 1%
+mh3-play         gross €  390  net €  296  unpriced 0%  top: Ocelot Pride 3%; Polluted Delta 2%; Sink into Stupor // Soporific Springs 2%
+otj-collector    gross €  290  net €  243  unpriced 0%  top: Mana Drain 3%; Vaultborn Tyrant 2%; Scapeshift (foil) 2%
+otj-play         gross €  218  net €  146  unpriced 0%  top: Mana Drain 6%; Terror of the Peaks 4%; Vaultborn Tyrant 3%
+pip-collector    gross €  770  net €  698  unpriced 0%  top: Nuka-Cola Vending Machine 1%; Sol Ring (foil) 1%; Wasteland 1%
+mkm-collector    gross €  309  net €  261  unpriced 1%  top: Teysa, Opulent Oligarch (foil) 4%; Vannifar, Evolved Enigma (foil) 4%; Aurelia, the Law Above (foil) 3%
+mkm-play         gross €  203  net €  141  unpriced 0%  top: Undercity Sewers 5%; Underground Mortuary 4%; Thundering Falls 4%
+rvr-collector    gross €  640  net €  574  unpriced 0%  top: Watery Grave (foil) 2%; Watery Grave 2%; Godless Shrine 2%
+rvr-draft        gross €  259  net €  186  unpriced 0%  top: Cyclonic Rift 2%; Bruvac the Grandiloquent 2%; Rhythm of the Wild 2%
+lci-collector    gross €  447  net €  390  unpriced 0%  top: Roaming Throne 3%; Hunting Velociraptor 3%; Underworld Breach (foil) 2%
+lci-draft        gross €  178  net €  114  unpriced 0%  top: Roaming Throne 8%; Cavern of Souls 4%; Fanatical Offering 4%
+lci-set          gross €  213  net €  158  unpriced 0%  top: Roaming Throne 9%; Cavern of Souls 4%; Ghalta, Stampede Tyrant 3%
+who-collector    gross €  439  net €  366  unpriced 0%  top: Cyberman Patrol (foil) 2%; Cyberman Patrol 1%; The Tenth Doctor (foil) 1%
+woe-collector    gross €  384  net €  328  unpriced 0%  top: Smothering Tithe (foil) 4%; Rhystic Study (foil) 4%; Rhystic Study (foil) 2%
+woe-draft        gross €  287  net €  201  unpriced 0%  top: Rhystic Study 4%; Candy Trail 3%; Smothering Tithe 3%
+woe-set          gross €  292  net €  223  unpriced 0%  top: Rhystic Study 4%; Smothering Tithe 3%; Agatha's Soul Cauldron 3%
+cmm-collector    gross €  306  net €  280  unpriced 7%  top: Deflecting Swat (foil) 6%; Jeweled Lotus (foil) 4%; Fierce Guardianship (foil) 3%
+cmm-draft        gross €  548  net €  445  unpriced 0%  top: Deflecting Swat 3%; Ashnod's Altar 3%; Fierce Guardianship 2%
+cmm-set          gross €  578  net €  483  unpriced 0%  top: Deflecting Swat 5%; Fierce Guardianship 4%; Jeweled Lotus 2%
+ltr-collector    gross €  712  net €  638  unpriced 0%  top: Sol Ring 4%; Sol Ring 4%; The One Ring 4%
+ltr-draft        gross €  294  net €  214  unpriced 0%  top: The One Ring 8%; Orcish Bowmasters 5%; Lórien Revealed 5%
+ltr-set          gross €  288  net €  220  unpriced 0%  top: The One Ring 10%; Orcish Bowmasters 7%; Delighted Halfling 4%
+mat-collector    gross €  137  net €  118  unpriced 33%  top: Nissa, Resurgent Animist (foil) 3%; Nissa, Resurgent Animist (foil) 3%; Nissa, Resurgent Animist 3%
+mom-collector    gross €  335  net €  284  unpriced 6%  top: Elesh Norn // The Argent Etchings (foil) 7%; Sheoldred // The True Scriptures (foil) 6%; Jin-Gitaxias // The Great Synthesis (foil) 4%
+mom-draft        gross €  191  net €  124  unpriced 0%  top: Ragavan, Nimble Pilferer 5%; Etali, Primal Conqueror // Etali, Primal Sickness 4%; Tribute to the World Tree 4%
+mom-set          gross €  192  net €  139  unpriced 0%  top: Etali, Primal Conqueror // Etali, Primal Sickness 6%; Ragavan, Nimble Pilferer 5%; Tribute to the World Tree 4%
+one-collector    gross €  336  net €  287  unpriced 0%  top: Sheoldred, the Apocalypse 7%; Sheoldred, the Apocalypse (foil) 5%; Sheoldred, the Apocalypse (foil) 4%
+one-draft        gross €  185  net €  112  unpriced 0%  top: Sheoldred, the Apocalypse 10%; Vorinclex, Monstrous Raider 3%; Mondrak, Glory Dominus 3%
+one-set          gross €  201  net €  142  unpriced 0%  top: Sheoldred, the Apocalypse 10%; Vorinclex, Monstrous Raider 3%; Mondrak, Glory Dominus 3%
+dmr-collector    gross €  447  net €  387  unpriced 0%  top: Enlightened Tutor 3%; Force of Will 2%; Vampiric Tutor 2%
+dmr-draft        gross €  315  net €  227  unpriced 0%  top: Snap 4%; Exploration 3%; Enlightened Tutor 3%
+30a-draft        gross € 8593  net € 8020  unpriced 1%  top: Black Lotus 8%; Black Lotus 8%; Timetwister 2%
+bro-collector    gross €  290  net €  236  unpriced 0%  top: Urza's Workshop 3%; Mox Amber (foil) 3%; Mox Amber 3%
+bro-draft        gross €  200  net €  126  unpriced 0%  top: Portal to Phyrexia 5%; Mox Amber 5%; Loran's Escape 5%
+bro-set          gross €  207  net €  145  unpriced 0%  top: Mox Amber 5%; Portal to Phyrexia 5%; Diabolic Intent 3%
+unf-collector    gross €  261  net €  214  unpriced 7%  top: Godless Shrine (foil) 4%; Plains (foil) 3%; Steam Vents (foil) 3%
+unf-draft        gross €  242  net €  159  unpriced 0%  top: Clowning Around 9%; Clown Car 3%; Mountain 3%
+dmu-collector    gross €  239  net €  196  unpriced 8%  top: Sheoldred, the Apocalypse 8%; Sheoldred, the Apocalypse 7%; Sheoldred, the Apocalypse (foil) 7%
+dmu-draft        gross €  140  net €   76  unpriced 0%  top: Sheoldred, the Apocalypse 11%; Cut Down 4%; Sheoldred, the Apocalypse 3%
+dmu-set          gross €  152  net €  101  unpriced 0%  top: Sheoldred, the Apocalypse 14%; Cut Down 4%; Leaf-Crowned Visionary 2%
+2x2-collector    gross €  248  net €  226  unpriced 7%  top: Mana Vault (foil) 4%; Imperial Seal (foil) 4%; Smothering Tithe (foil) 4%
+2x2-draft        gross €  438  net €  365  unpriced 0%  top: Imperial Seal 4%; Force of Negation 4%; Phyrexian Altar 4%
+clb-collector    gross €  586  net €  525  unpriced 13%  top: Ancient Copper Dragon (foil) 4%; Ancient Copper Dragon 4%; Ancient Copper Dragon 3%
+clb-draft        gross €  390  net €  292  unpriced 0%  top: Avenging Hunter 5%; Ancient Copper Dragon 4%; Displacer Kitten 4%
+clb-set          gross €  246  net €  192  unpriced 7%  top: Ancient Copper Dragon 5%; Displacer Kitten 3%; Ancient Silver Dragon 2%
+snc-collector    gross €  194  net €  149  unpriced 0%  top: Waterfront District (foil) 6%; Ledger Shredder 2%; Raffine's Tower 2%
+snc-draft        gross €  144  net €   77  unpriced 0%  top: An Offer You Can't Refuse 4%; Slip Out the Back 4%; Jetmir's Garden 3%
+snc-set          gross €  150  net €   98  unpriced 0%  top: Jetmir's Garden 5%; Raffine's Tower 5%; Spara's Headquarters 4%
+neo-collector    gross €  305  net €  255  unpriced 0%  top: Boseiju, Who Endures (foil) 4%; Boseiju, Who Endures 3%; Boseiju, Who Endures 3%
+neo-draft        gross €  217  net €  147  unpriced 0%  top: Boseiju, Who Endures 8%; Tamiyo's Safekeeping 7%; Otawara, Soaring City 5%
+neo-set          gross €  235  net €  179  unpriced 0%  top: Boseiju, Who Endures 10%; Otawara, Soaring City 6%; Takenuma, Abandoned Mire 2%
+dbl-draft        gross €  180  net €  111  unpriced 0%  top: Kessig Flamebreather 3%; The Meathook Massacre 2%; Reckless Impulse 2%
+vow-collector    gross €  163  net €  116  unpriced 0%  top: Edgar, Charmed Groom // Edgar Markov's Coffin 3%; Hollowhenge Overlord 2%; Swamp (foil) 2%
+vow-draft        gross €  156  net €   80  unpriced 0%  top: Belligerent Guest 10%; Kessig Flamebreather 9%; End the Festivities 3%
+vow-set          gross €  161  net €  100  unpriced 0%  top: Belligerent Guest 6%; Kessig Flamebreather 4%; Toxrill, the Corrosive 2%
+mid-collector    gross €  134  net €   91  unpriced 0%  top: The Meathook Massacre 3%; Hordewing Skaab 2%; Wilhelt, the Rotcleaver 2%
+mid-draft        gross €  107  net €   36  unpriced 0%  top: The Meathook Massacre 6%; Swamp 4%; Swamp 3%
+mid-set          gross €  129  net €   69  unpriced 0%  top: The Meathook Massacre 4%; Ancient Tomb 2%; Swamp 2%
+afr-collector    gross €  247  net €  199  unpriced 0%  top: Old Gnawbone 5%; Old Gnawbone (foil) 4%; Xorn 3%
+afr-draft        gross €  177  net €  112  unpriced 0%  top: Unexpected Windfall 6%; Circle of Dreams Druid 4%; Old Gnawbone 4%
+afr-set          gross €  181  net €  127  unpriced 0%  top: Old Gnawbone 6%; Xorn 5%; Circle of Dreams Druid 4%
+mh2-collector    gross €  516  net €  456  unpriced 0%  top: Force of Negation (foil) 7%; Prismatic Vista (foil) 4%; Scalding Tarn (foil) 3%
+mh2-draft        gross €  311  net €  230  unpriced 0%  top: Esper Sentinel 6%; Urza's Saga 6%; Arid Mesa 4%
+mh2-set          gross €  347  net €  280  unpriced 0%  top: Esper Sentinel 3%; Urza's Saga 3%; Solitude 3%
+stx-collector    gross €  520  net €  461  unpriced 0%  top: Demonic Tutor (foil) 16%; Dark Ritual (foil) 4%; Tainted Pact (foil) 4%
+stx-draft        gross €  156  net €   83  unpriced 0%  top: Demonic Tutor 7%; Teferi's Protection 4%; Tainted Pact 3%
+stx-set          gross €  161  net €  103  unpriced 0%  top: Demonic Tutor 6%; Teferi's Protection 4%; Tainted Pact 3%
+tsr-draft        gross €  349  net €  258  unpriced 0%  top: Urborg, Tomb of Yawgmoth 6%; Gemstone Caverns 4%; Sliver Legion 2%
+khm-collector    gross €  276  net €  221  unpriced 0%  top: Birgi, God of Storytelling // Harnfel, Horn of Bounty 5%; Birgi, God of Storytelling // Harnfel, Horn of Bounty (foil) 3%; Tergrid, God of Fright // Tergrid's Lantern 3%
+khm-draft        gross €  191  net €  114  unpriced 0%  top: Masked Vandal 5%; Birgi, God of Storytelling // Harnfel, Horn of Bounty 4%; Vorinclex, Monstrous Raider 4%
+khm-set          gross €  216  net €  142  unpriced 0%  top: Birgi, God of Storytelling // Harnfel, Horn of Bounty 3%; Vorinclex, Monstrous Raider 3%; Tibalt's Trickery 2%
+cmr-collector    gross €  336  net €  290  unpriced 20%  top: Jeska's Will 2%; Jeweled Lotus 2%; Mana Drain 2%
+cmr-draft        gross €  260  net €  186  unpriced 0%  top: Jeska's Will 6%; Jeweled Lotus 4%; Mana Drain 4%
+znr-collector    gross €  294  net €  248  unpriced 0%  top: Ancient Tomb (foil) 5%; Sea Gate Restoration // Sea Gate, Reborn 2%; Scute Swarm 2%
+znr-draft        gross €  165  net €  103  unpriced 0%  top: Malakir Rebirth // Malakir Mire 11%; Bala Ged Recovery // Bala Ged Sanctuary 5%; Sea Gate Restoration // Sea Gate, Reborn 4%
+znr-set          gross €  195  net €  140  unpriced 0%  top: Malakir Rebirth // Malakir Mire 10%; Bala Ged Recovery // Bala Ged Sanctuary 5%; Sea Gate Restoration // Sea Gate, Reborn 4%
+2xm-draft        gross €  428  net €  352  unpriced 0%  top: Mox Opal 7%; Chrome Mox 4%; Exploration 2%
+m21-collector    gross €  256  net €  206  unpriced 0%  top: Grim Tutor 3%; Ugin, the Spirit Dragon 3%; Ugin, the Spirit Dragon 3%
+m21-draft        gross €  140  net €   76  unpriced 0%  top: Heroic Intervention 6%; Terror of the Peaks 6%; Chromatic Orrery 4%
+iko-collector    gross €  399  net €  342  unpriced 0%  top: Zagoth Triome 4%; Savai Triome 4%; Indatha Triome 4%
+iko-draft        gross €  180  net €  106  unpriced 0%  top: The Ozolith 14%; Zagoth Triome 4%; Savai Triome 4%
+thb-collector    gross €  203  net €  162  unpriced 0%  top: Island (foil) 5%; Swamp (foil) 4%; Shadowspear 4%
+thb-draft        gross €  164  net €   90  unpriced 0%  top: Shadowspear 9%; Thassa's Oracle 5%; Swamp 5%
+Card Kingdom: https://api.cardkingdom.com/api/v2/pricelist, 155470 rows; first: {"id":10000,"sku":"4ED-117","scryfall_id":"a363bc91-8278-448e-9d5c-564e4b51eb62","url":"mtg/4th-edition/abomination","name":"Abomination","variation":"","edition":"4th Edition","is_foil":"false","price_retail":"0.35","qty_retail":27,"price_buy":"0.01","qty_buying":10,"condition_values":{"nm_price":"0.35","nm_qty":0,"ex_price":"0.28","ex_qty":20,"vg_price":"0.25","vg_qty":7,"g_price":"0.18","g_qty"
+Card Kingdom prices: 34651 cards
+wrote 120 products in 1070 s
